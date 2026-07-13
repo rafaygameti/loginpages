@@ -1,4 +1,4 @@
-import Taj from "./Components/Taj"
+import Taj from "./studentportal/Taj"
 // import StudentDashboard from "./Components/StudentDashboard"
 
 function App() {
