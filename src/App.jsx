@@ -1,16 +1,9 @@
-import Taj from "./studentportal/Taj"
-// import StudentDashboard from "./Components/StudentDashboard"
 
-function App() {
+import Taj from "./studentportal/Taj";
  
-
-  return (
-    <>
-     <Taj/>
-     {/* <StudentDashboard/> */}
-
-    </>
-  )
+function App() {
+  return <Taj />;
 }
-
-export default App
+ 
+export default App;
+ 
